@@ -16,6 +16,9 @@ Hello Python
 PS D:___Projects>
 What is .venv? venv = virtual environment
 
+
+Install opcua and prepare your .venv Activate .venv 1 "Activate.ps1" cd D:___Projects\opcua ..venv\Scripts\Activate.ps1 In an Error occured that you cant run scripts, run: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass Run ..venv\Scripts\Activate.ps1 again 2 install OPC UA Plugin pip install opcua
+
 venv is a virtual environment that contains all relevant Files you need for your code.
 
 .venv/ ├─ Scripts/ │ ├─ python.exe │ ├─ pip.exe │ └─ activate.ps1 ├─ Lib/ │ └─ site-packages/
