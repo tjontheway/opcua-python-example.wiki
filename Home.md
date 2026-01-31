@@ -48,13 +48,19 @@ The venv is a virtual environment that contains all relevant Files you need for 
 
 If an Error occured that you cant run scripts, run:
  
-"Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass" and repeat Step 2.
+    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+repeat Step 2.
 
 ### 3. Install opcua (or other plugins)
 
-Enter "pip install opcua" in PowerShell
+Enter in PowerShell:
 
-Enter "pip install cryptography" in PowerShell
+    pip install opcua
+
+and/or other plugins as:
+
+    pip install cryptography
 
 
 
