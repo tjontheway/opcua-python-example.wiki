@@ -2,7 +2,7 @@ Get Started with python opcua:
 
 1 Install VSC "https://code.visualstudio.com/"
 
-2 install Python "https://www.python.org/"
+2 install Python "https://www.python.org/"``
     To check Version enter in console "python --version"
 
 3 Get Stated with Python Development
