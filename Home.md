@@ -1,13 +1,16 @@
 Get Started with python opcua:
 
 1 Install VSC "https://code.visualstudio.com/"
+
 2 install Python "https://www.python.org/"
     To check Version enter in console "python --version"
+
 3 Get Stated with Python Development
-  Welcome screen in VSC
-    Open Folder (Project Folder)
-        Create a Python environment (.venv)
-        Choose interpreter (Python 3.1x.x)
+    Welcome screen in VSC
+        Open Folder (Project Folder)
+            Create a Python environment (.venv)
+            Choose interpreter (Python 3.1x.x)
+
 4 Create a script.py File in .venv
     print('Hello Python')
     Hello Python
